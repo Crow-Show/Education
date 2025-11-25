@@ -15,7 +15,7 @@ Console.Clear();
 
 Console.WriteLine($@"Исходное время: {input} секунд
 
-Общее время:
+Итоговое время:
 {day} дней
 {hour} часов
 {minute} минут
